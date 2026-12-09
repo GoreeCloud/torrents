@@ -1,0 +1,22 @@
+[package]
+name = "goreecloud-torrents"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+license = "AGPL-3.0-or-later"
+description = "Offline local transfer intent and diagnostic foundation"
+repository = "https://github.com/GoreeCloud/torrents"
+
+[lib]
+name = "torrents_core"
+path = "src/lib.rs"
+
+[[bin]]
+name = "torrents"
+path = "src/main.rs"
+
+[dependencies]
+rusqlite = { version = "=0.41.0", features = ["bundled"] }
+serde = { version = "=1.0.230", features = ["derive"] }
+serde_json = "=1.0.157"
+url = "=2.5.9"
